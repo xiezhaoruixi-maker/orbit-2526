@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#202a50">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src blob: data:; connect-src 'self'; font-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>2025–2026</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#16223d;color:#fff4dd}
+body{font:1rem/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse 110% 85% at 68% 112%,#c08387 0,transparent 78%),linear-gradient(175deg,#11213d,#334576 53%,#6b6288);padding:4vh 16px 12vh;position:relative;isolation:isolate;overflow:hidden}
+#night{position:absolute;z-index:-1;inset:0;overflow:hidden}
+#night i{width:2px;height:2px;background:#ffe2ae;position:absolute;border-radius:50%;box-shadow:0 0 5px #ffe0ae}
+#art{width:min(17rem,69vw);margin:0 0 1.25rem;overflow:visible}
+#plane{transform-origin:126px 48px;animation:drift 3s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translate(-4px,3px) rotate(-5deg)}50%{transform:translate(3px,-4px) rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){#plane{animation:none}}
+h1{font:normal clamp(2rem,9vw,2.7rem)/1.18 Georgia,serif;letter-spacing:.045em;text-shadow:0 2px 6px #211f4530;margin:0 0 1.1rem}
+h1 svg{width:.62em;vertical-align:middle;margin:-.13em .17em 0;transform:rotate(-9deg)}
+#label,#number{font-size:1rem;letter-spacing:.06em}
+#number{font:italic 1.12rem Georgia,serif;display:inline-block;min-width:2.4em}
+#status{margin:.55rem 0 0;max-width:19em;font-size:1rem}
+#retry{margin-top:1rem;background:none;color:inherit;padding:.6em 1em;border:0;text-decoration:underline;text-underline-offset:5px;font:inherit}
+</style>
+</head>
+<body>
+<main id="page">
+<div id="night" aria-hidden="true"></div>
+<svg id="art" viewBox="0 0 252 94" aria-hidden="true">
+ <path d="M10 82C83 78 61 11 32 35C11 58 55 89 129 50" stroke="#ffe1a4" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="0 7.5" fill="none"/>
+ <g id="plane" transform="rotate(-15 139 51)">
+ <path fill="#ff8778" d="M103 45L92 25L101 25L123 44M132 41L118 13L129 13L161 44"/>
+ <path fill="#fff2cb" d="M92 43L161 40Q184 41 189 53C190 68 128 65 108 58L92 47Z"/>
+ <path fill="#ec685d" d="M172 42Q190 46 189 54Q185 59 175 60Z"/>
+ <path fill="#ff8778" d="M135 54L113 84L128 84L163 54Z"/>
+ <path fill="#fff2cb" d="M136 54L119 77L135 77L164 54Z"/>
+ <g fill="#1a2e50"><circle cx="124" cy="49" r="3"/><circle cx="136" cy="49" r="3"/><circle cx="148" cy="49" r="3"/><path d="M162 40Q173 39 179 44Q159 53 162 40"/></g>
+ </g>
+ <path fill="#ffe7ac" d="M218 3q2 14 11 14q-9 1-11 14q-1-13-11-14q10-1 11-14M234 32q1 8 6 8q-5 1-6 8q-1-7-6-8q5 0 6-8"/>
+</svg>
+<h1>2025 <svg viewBox="0 0 28 24" aria-label="♡"><path fill="#ffb29a" d="M13 21Q-2 9 3 5Q8 1 13 10C19-2 30 2 23 12Q20 16 13 21Z"/></svg> 2026</h1>
+<div role="status"><span id="label"></span> <span id="number"></span></div>
+<p id="status"></p><button hidden id="retry">重新打开</button>
+<noscript>请在浏览器中启用 JavaScript。</noscript>
+</main>
+<script src="./flight.js"></script>
+</body></html>
